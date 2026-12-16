@@ -23,7 +23,7 @@
   .allitems p{
   color: black;
   margin-top:-15px;
-    font-size: 16px;
+    font-size: 18px;
   }
 #topline{
 background-color:green;
@@ -53,15 +53,16 @@ height: 120px;
   }
   .allveges p{
   margin-top: -5px;
-  font-size: 17px;
+  font-size: 16px;
   }
 .allveges{
-width: 250px;
-margin-left:92.5px;
-  display: flex;
-  flex-wrap: wrap;
-   row-gap: 10px;
-  column-gap: 8px;
+width:calc(100%-120px);
+margin-left:110px;
+  display: grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+   gap: 15px;
+  padding: 10px;
+  box-sizing:border-box;
   }
   .allveges button{
   background-color:green;
@@ -73,12 +74,37 @@ margin-left:92.5px;
     margin-top: -15px;
     }
 .allvege{
+  width:100%;
+  min-width:0;
+  box-sizing:border-box;
   border:0.5px black solid;
   border-radius:10px;
   display: flex;
   flex-direction: column;
   align-items:center;
     }
+  /*Desktop-5 Columns*/
+  @media (min-width:901px){
+  .allveges{
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    }
+  }
+  /*Tablets-3 Columns*/
+  @media (min-width:601px) and (max-width:900px){
+  .allveges{
+      grid-template-columns:repeat(3,minmax(0,1fr));
+    }
+  }
+  /*Mobile-2 Columns*/
+  @media (max-width:600px){
+  .allveges{
+    width:calc(100%-100px);
+    margin-left:100px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+    padding:5px;
+    }
+  }
 </style>
 </head>
 <body>
