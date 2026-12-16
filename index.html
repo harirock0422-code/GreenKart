@@ -55,8 +55,8 @@
         </li>
       </ul>
       <form class="d-flex" role="search">
-      <input class="form-control me-2" type="search" placeholder="Search Vegetables" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
+      <input class="form-control me-2" type="search"  id="SearchInput" placeholder="Search Vegetables" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit" onclick="searchproduct()">Search</button>
       </form>
     </div>
   </div>
@@ -160,5 +160,23 @@
 <br>📞 Phone: +91 XXXXX XXXXX</p>
 <p class="contact">© 2026 GreenKart. All Rights Reserved.</p>
 </div>
+<script type="text/javascript">
+function searchproduct(){
+var searchValue=document.getElementById("SearchInput").value;
+if (searchValue === "vegetables"){
+    window.location.href = "Vegefruits.html";
+} else if (searchValue === "fruits"){
+    window.location.href = "Vegefruits1.html";
+} else if (searchValue === "dryfruits"){
+    window.location.href = "Vegefruits2.html";
+} else if (searchValue === "flowers"){
+    window.location.href = "Vegefruits3.html";
+} else if (searchValue === "herbs"){
+    window.location.href = "Vegefruits4.html";
+  } else {
+    alert("Product not Found!")
+    }
+}
+</script>
 </body>
 </html>
